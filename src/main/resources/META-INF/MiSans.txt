@@ -1,0 +1,10 @@
+This mod uses MiSans Latin Semibold by Xiaomi Inc. for English letters,
+decimal digits and the question mark in its tavern UI.
+
+The embedded font is an unmodified file from the official MiSans Latin
+distribution. It is used under the MiSans Fonts Intellectual Property
+License Agreement.
+
+Official distribution: https://hyperos.mi.com/font/en/details/latin/
+License: https://hyperos.mi.com/font/en/download/
+Embedding FAQ: https://hyperos.mi.com/font/en/faq/

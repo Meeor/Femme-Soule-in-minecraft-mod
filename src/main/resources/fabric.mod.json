@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "femme",
+  "version": "${version}",
+  "name": "팜수르의 술집",
+  "description": "카운터 너머의 팜수르와 펼치는 1인칭 술 대결",
+  "environment": "*",
+  "custom": {"femme:font_credit": "MiSans Latin by Xiaomi Inc."},
+  "entrypoints": {
+    "main": ["kr.meeor.femme.FemmeMod"],
+    "client": ["kr.meeor.femme.client.FemmeClient"]
+  },
+  "mixins": ["femme.mixins.json", {"config":"femme.client.mixins.json","environment":"client"}],
+  "depends": {
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.167.0"
+  }
+}

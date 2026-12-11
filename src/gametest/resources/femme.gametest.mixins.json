@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "kr.meeor.femme.client.testmixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ActorSampleMixin",
+    "EntryPresentationMixin",
+    "EntryPassageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

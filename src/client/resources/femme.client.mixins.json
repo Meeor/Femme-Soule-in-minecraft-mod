@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "kr.meeor.femme.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FemmeSceneUniformMixin",
+    "FemmeLoadingMixin",
+    "FemmePassageFrameMixin",
+    "FemmeCameraMixin",
+    "FemmeOptionsMixin",
+    "FemmeInputMixin",
+    "FemmeKeyboardMixin",
+    "FemmeMouseMixin",
+    "FemmeTavernEffectMixin",
+    "FemmeCameraEffectsMixin",
+    "FemmeFirstPersonMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

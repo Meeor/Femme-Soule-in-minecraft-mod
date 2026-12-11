@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "femme_tavern_checks",
+  "name": "Femme Tavern Gameplay Checks",
+  "version": "1",
+  "environment": "client",
+  "mixins": ["femme.gametest.mixins.json"],
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "kr.meeor.femme.client.TavernPlaythrough",
+      "kr.meeor.femme.client.TavernOutcomes"
+    ]
+  }
+}

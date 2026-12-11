@@ -1,0 +1,22 @@
+.gradle/
+build/
+run/
+logs/
+.idea/
+__pycache__/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+*.bbmodel
+*.blend
+*.fmr.gz
+*.ttf
+src/main/resources/assets/femme/models/runtime/
+src/main/resources/assets/femme/textures/runtime/
+femme-motion-study/
+tools/export_femme_runtime.py
+팜수르 지옥 래퍼런스/
+
+*.mp4
+!media/gameplay.mp4
